@@ -1,0 +1,6 @@
+{
+  "name": "NEXA MUSIC",
+  "description": "Offline-resilient, zero-dependency music streaming web application in a single self-contained HTML file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
